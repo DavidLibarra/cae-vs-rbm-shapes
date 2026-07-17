@@ -57,4 +57,4 @@ El script:
 
 ## Licencia
 
-MIT (puedes reemplazar esta sección si prefieres otra licencia).
+MIT.
